@@ -1,0 +1,59 @@
+<section class="plate" id="explore" data-toc="Hold a meeting" aria-labelledby="explore-h">
+  <h2 id="explore-h">Hold a meeting</h2>
+  <p class="how">Who speaks for the owners who stay home? Switch proxies on and off for the same meeting, then remove district heating to see whether another option can win 70% support.</p>
+  <p class="before">{{evidence:simulation}} <span>It runs the published rules (thesis Equations 4 and B1 to B9, option scores from Table 5.7) on made-up owners. Expect different numbers from the study and, between the two extremes, another usual winner.</span></p>
+  <div class="demo" data-demo="delegation"><noscript><p>This model needs JavaScript. The results of the study follow below.</p></noscript></div>
+</section>
+
+{{ notice }}
+
+<section class="prose" id="problem" data-toc="The problem">
+  <h2>The problem</h2>
+  <p>Dutch associations often need half of all votes present before a decision counts, and attendance seldom gets there. The meeting is then repeated weeks later. Many owners already solve this informally: they sign a general proxy and give it to a neighbor they trust. The practice is common and has rarely been studied as a way to decide on energy retrofits.</p>
+  <p>Five interviews with association members in November 2024 showed that this picture is plausible. They described less involved owners deferring to knowledgeable neighbors, and successful associations preparing the vote in small groups. The interviews support the assumptions. They do not measure how common the practice is.</p>
+</section>
+
+<section class="works" id="model" data-toc="How the model works">
+  <h2>How the model works</h2>
+  <ol class="layers">
+    <li><h3>Delegation</h3><p>On average 65% of owners attend. Everyone else gives a general proxy to the attendee they trust most, so all 50 shares count.</p></li>
+    <li><h3>Consensus</h3><p>The representatives, now carrying different weights, start from the heating option closest to their own preferences. Round by round they move toward the people they trust, until support is strong or progress stops.</p></li>
+  </ol>
+  {{eq:trust}}
+  {{eq:consensus}}
+  <p class="prose">Owners weigh economy, sustainability and comfort. Their preferences are derived from the Dutch housing survey WoON 2018 with a fuzzy rule base, which turns answers such as "agree" and values such as income into gradual scores. The same method scores four heating options. District heating comes out as the only balanced one.</p>
+</section>
+
+<section class="prose" id="findings" data-toc="What it shows">
+  <h2>What the model shows</h2>
+  <p>Delegation with consensus reaches <a href="#fig-procedures" data-mark="Delegation, consensus">93.2%</a> support on average, close to the <a href="#fig-procedures" data-mark="Everyone attends, consensus">98.0%</a> of a meeting that everyone attends. That sounds like a large gain over <a href="#fig-procedures" data-mark="No delegation, consensus">87.4%</a> without delegation, so I tested it on equal terms: the same people in the room, with and without proxies. The difference is then 4.0 points (95% interval 0.5 to 7.5). At 50% attendance it is 2.2 points and no longer statistically significant.</p>
+</section>
+
+{{fig:procedures}}
+
+<section class="prose">
+  <p>So the main value of delegation is that absent owners are represented. Part of the higher support is mechanical, because votes held by one person move together.</p>
+</section>
+
+{{fig:optionspace}}
+
+<section class="prose">
+  <p>The procedures agree on a winner because a middle option exists. Leave owners with a choice between <a href="#fig-optionspace" data-mark="Boiler or heat pump 1 only">two extremes</a> and support drops to levels that would often miss a 70% rule. The winner then depends on the procedure and on who happens to attend. A better procedure cannot replace an acceptable option.</p>
+</section>
+
+<section class="limits" id="limits" data-toc="What to keep in mind">
+  <h2>What to keep in mind</h2>
+  <ul>
+    <li>The consensus routine is built to bring people closer. High agreement at the end is a property of the method and says nothing about real unanimity or legitimacy.</li>
+    <li>Everyone in the model attends or delegates. Silent abstention is left out.</li>
+    <li>The trust weights and the fuzzy rules are expert choices. Changing the trust weights or the network moved average support by less than one point.</li>
+    <li>Proxies can concentrate power. Caps, transparency and the right to withdraw a proxy matter in practice and are not modeled.</li>
+  </ul>
+</section>
+
+<section class="mine" id="mine" data-toc="My part">
+  <h2>My part</h2>
+  <div><h3>Contribution</h3><p>First author. I designed the two-stage model, built the pipeline from survey data to household profiles, wrote the code and ran the controlled and robustness experiments, with supervision from Dujuan Yang and Qi Han.</p></div>
+  <div><h3>Skills used</h3><p>Survey microdata processing, fuzzy inference, group decision and consensus methods, network modeling, paired experiments and effect sizes, robustness tests of trust weights, networks and options.</p></div>
+  <div><h3>Where it is useful</h3><p>For associations and their managers, it suggests arranging proxies before the meeting and putting at least one workable compromise on the agenda.</p></div>
+</section>

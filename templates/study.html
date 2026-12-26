@@ -1,0 +1,27 @@
+<article class="study-{{ slug }}">
+<header class="study-head">
+  <div class="cover" aria-hidden="true"><img src="{{ image }}" alt="" width="1400" height="700" fetchpriority="high"></div>
+  <div>
+    <p class="kicker"><span class="station"><span class="sr">Study </span>{{ number }}</span> {{ method }}</p>
+    <h1>{{ headline }}</h1>
+    <p class="lead">{{ lead }}</p>
+    {{ status }}
+    <a class="explore-now" href="#explore">Explore the study <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+<div class="study-body">
+{{ toc }}
+<div class="story">
+<section class="rq"><p><span>{{ question_label }}</span> <q>{{ question }}</q></p></section>
+{{ content }}
+<section aria-labelledby="sources">
+  <h2 id="sources">Paper and code</h2>
+  <ul class="refs">{{ sources }}{{ code }}</ul>
+</section>
+</div>
+</div>
+<footer class="onward">
+  <div><p class="ask">{{ ask }}</p><h2><a href="{{ next_url }}">{{ next_title }}</a></h2><p><a class="btn" href="{{ next_url }}">{{ next_label }}</a></p></div>
+  <a class="cover" href="{{ next_url }}" tabindex="-1" aria-hidden="true"><img src="{{ next_image }}" alt="" width="1400" height="700" loading="lazy"></a>
+</footer>
+</article>

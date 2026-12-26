@@ -1,0 +1,135 @@
+<section class="hero">
+  <div class="hero-text">
+    <p class="intro-line">Xinyi Mu, PhD <span></span> Eindhoven University of Technology</p>
+    <h1>Decisions no household can <em>make alone</em></h1>
+    <p>I build agent-based models of how neighbors choose new heating systems. In an apartment building, one vote can bind every owner. On a street, individual choices can determine whether a heat network gets built.</p>
+    <div class="hero-links"><a href="#studies">Six studies <span aria-hidden="true">↓</span></a><a href="studies/voting.html#explore">Try the voting model <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <div class="scene">
+    <img src="assets/img/hero.webp" alt="An apartment building and a row of individual homes share a Dutch canal bank. Some roofs have solar panels." width="1672" height="941" fetchpriority="high">
+  </div>
+</section>
+
+<section class="doors" aria-label="Where to start">
+  <div><h2><a href="resources.html">For researchers</a></h2><p>Four journal articles, two manuscripts, the thesis, and sources for the research findings.</p></div>
+  <div><h2><a href="#methods">For technical teams</a></h2><p>What I can build, with which methods, and my part in each model.</p></div>
+  <div><h2><a href="#stuck">For associations and municipalities</a></h2><p>Five ways a shared heating decision can stall, and what to check.</p></div>
+</section>
+
+<section class="question" id="question" aria-labelledby="question-h">
+  <h2 id="question-h" class="sr">The question behind the research</h2>
+  <p class="big">How can collective decision-making in energy transitions be conceptualized and modeled as a <em>multi-scale socio-technical process?</em></p>
+  <div class="two">
+    <div><h3>An explicit collective choice</h3><p>Owners in a Dutch homeowner association (a <i lang="nl">vereniging van eigenaars</i>, or VvE) vote. The result binds everyone, including those who voted against. Studies 2, 3 and 4 model this.</p></div>
+    <div><h3>An emergent collective outcome</h3><p>Neighbors choose one by one. Nobody decides for the street, and still their choices settle together whether a heat network can exist. Study 5 models this.</p></div>
+  </div>
+  <div class="demo" data-demo="choice">
+    <p class="before">{{evidence:illustration}} <span>The same 30 homes on both sides. The 70% majority follows Study 3. The 40% needed for a heat network is invented for this picture.</span></p>
+    <noscript><p>At 60% support, a building with a 70% rule keeps its boilers although 18 of 30 owners wanted to change. On a street, the same 18 homes would be enough for a heat network that needs 12.</p></noscript>
+  </div>
+  <details class="conversation" data-js>
+    <summary>What if neighbors talk before the vote?</summary>
+    <div class="talk">
+      <div>
+        <p>In this illustration, 30 apartment owners listen to neighbors whose views are close to theirs. Each window represents one owner. Blue means they lean toward the plan, lilac means they lean against it.</p>
+        <canvas data-windows role="img" aria-label="Thirty apartment windows showing the current balance of support"></canvas>
+      </div>
+      <div>
+        <label class="label" for="open">How far apart can two views be and still be heard?</label>
+        <input id="open" type="range" min="4" max="60" value="22">
+        <p class="ends" aria-hidden="true"><span>Closer views</span><span>Wider range</span></p>
+        <p class="now" data-now role="status"></p>
+        <div class="btns">
+          <button type="button" class="btn" data-vote>Take a vote</button>
+          <button type="button" class="btn btn-quiet" data-news>Share good news</button>
+          <button type="button" class="btn btn-quiet" data-again>Start over</button>
+        </div>
+        <p class="small">Each change starts another round of discussion. The plan needs 21 of 30 votes. <a href="studies/voting.html#explore">Explore the full voting demonstration</a>.</p>
+      </div>
+    </div>
+  </details>
+</section>
+
+<section class="explorer" id="studies" aria-labelledby="studies-h">
+  <header>
+    <h2 id="studies-h">Six studies along one river</h2>
+    <p class="lede">Each study takes up a question the previous one left open. Studies 1 to 5 form the thesis. Study 6 followed it and brings the levels together in the design of a retrofit program. The models share concepts and standards; they are not one linked system.</p>
+  </header>
+  {{ explorer }}
+</section>
+
+<div class="mistline" aria-hidden="true"></div>
+
+<section class="stuck" id="stuck" aria-labelledby="stuck-h">
+  <header>
+    <h2 id="stuck-h">Where is a shared decision stuck?</h2>
+    <p>The five models each describe a different way for a heating decision to stall. In practice they can occur together. Read them as things to check, not as advice on what to do.</p>
+  </header>
+  <div class="signs" role="tablist" aria-label="What you might notice" aria-orientation="vertical">
+    <button type="button" role="tab" id="sign-1" aria-controls="answer-1" aria-selected="true">News reaches some groups and not others. Clusters of neighbors hold opposite views.</button>
+    <button type="button" role="tab" id="sign-2" aria-controls="answer-2" aria-selected="false" tabindex="-1">The same plan returns to each meeting, and votes keep changing.</button>
+    <button type="button" role="tab" id="sign-3" aria-controls="answer-3" aria-selected="false" tabindex="-1">Few owners attend. Proposals miss the quorum or split between two extremes.</button>
+    <button type="button" role="tab" id="sign-4" aria-controls="answer-4" aria-selected="false" tabindex="-1">Residents are interested, but the supplier or the grid operator is waiting.</button>
+    <button type="button" role="tab" id="sign-5" aria-controls="answer-5" aria-selected="false" tabindex="-1">There is a grant, but the people it is meant for do not use it.</button>
+  </div>
+  <div class="answers">
+    <div class="answer" role="tabpanel" id="answer-1" aria-labelledby="sign-1"><h3>Support fails to form</h3><p>People discount views far from their own, and early bad news spreads quickly. Once enough people have turned away, the discussion ends before anyone votes.</p><p><b>Look at</b> who hears first and when, and at people who link separate groups.</p><p><a href="studies/voting.html">Study 2: How support forms before a vote</a></p></div>
+    <div class="answer" role="tabpanel" id="answer-2" aria-labelledby="sign-2"><h3>Support erodes between meetings</h3><p>Uncertain owners reconsider before a majority holds. Some of the movement is learning and some is chance, so one changed vote tells you little.</p><p><b>Look at</b> whether owners have a trusted, well-connected source of clear information between meetings.</p><p><a href="studies/learning.html">Study 3: How support survives from one meeting to the next</a></p></div>
+    <div class="answer" role="tabpanel" id="answer-3" aria-labelledby="sign-3"><h3>Support never becomes a representative decision</h3><p>The shares of absent owners do not count, or there is no acceptable middle option on the table.</p><p><b>Look at</b> proxies arranged before the meeting, and at a compromise that most owners can live with.</p><p><a href="studies/delegation.html">Study 4: Who speaks for the owners who stay home</a></p></div>
+    <div class="answer" role="tabpanel" id="answer-4" aria-labelledby="sign-4"><h3>Support meets a threshold</h3><p>A heat network needs enough homes before it exists at all. If the supplier waits for firm commitments, no home can go first.</p><p><b>Look at</b> how early interest is registered, and at what the heat tariff and the carbon price signal.</p><p><a href="studies/neighborhood.html">Study 5: When support meets pipes, prices and the grid</a></p></div>
+    <div class="answer" role="tabpanel" id="answer-5" aria-labelledby="sign-5"><h3>Support meets an offer that does not fit</h3><p>A grant that is paid after installation does not help a household that cannot pay first. Money reserved for shared work stays unused when the association votes it down.</p><p><b>Look at</b> who can pay in advance, and at how likely the association is to agree, before dividing the budget.</p><p><a href="studies/program-design.html">Study 6: Designing offers that households and associations can accept</a></p></div>
+  </div>
+</section>
+
+<section aria-labelledby="together">
+  <h2 id="together">What the six studies show together</h2>
+  <div class="together-grid">
+    <div><h3>Keeping support matters as well as winning it</h3><p>In Study 3, a higher success rate goes together with fewer supporters leaving, not with more opponents joining. In Study 5, passing the entry threshold helps keep the heat network on offer.</p></div>
+    <div><h3>Process changes outcomes</h3><p>Information, meeting procedures and entry thresholds change the simulated outcome while the heating options stay the same. The thesis models do not compare these effects with subsidies or loans; Study 6 takes up grants, loans and voting rules.</p></div>
+    <div><h3>Differences between people decide what works</h3><p>The same message or rule acts on some households and leaves others untouched. A model of the average household would miss who tips the vote.</p></div>
+    <div><h3>Problems can add up across levels</h3><p>A plan can fail because support slipped, because owners were absent, or because a supplier did not see enough interest. Study 6 follows one offer through several levels. In its simulated community, 32% of the technical savings is left after finance, choice and an association's vote.</p></div>
+  </div>
+  <p class="caution">None of these models has been validated against observed decisions. They are transparent testbeds that show what follows from stated assumptions, and which hypotheses are worth taking into the field.</p>
+</section>
+
+<section class="methods" id="methods" aria-labelledby="methods-h">
+  <header>
+    <h2 id="methods-h">What I can do, and where I did it</h2>
+    <p class="lede">From reading a field to coupling engineering models with behavior. A full disc marks a method that was central to a study, an open one a method that played a part.</p>
+  </header>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Methods by study">
+  <table class="matrix" data-matrix>
+    <thead><tr><th scope="col">What I can do</th><th scope="col">With what</th><th scope="col" class="k"><a class="station" href="studies/review.html" title="Study 1">1</a></th><th scope="col" class="k"><a class="station" href="studies/voting.html" title="Study 2">2</a></th><th scope="col" class="k"><a class="station" href="studies/learning.html" title="Study 3">3</a></th><th scope="col" class="k"><a class="station" href="studies/delegation.html" title="Study 4">4</a></th><th scope="col" class="k"><a class="station" href="studies/neighborhood.html" title="Study 5">5</a></th><th scope="col" class="k"><a class="station" href="studies/program-design.html" title="Study 6">6</a></th><th scope="col" class="use">Also useful for</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Map a research field</th><td>PRISMA review, coding scheme, co-occurrence analysis, search-robustness check</td><td class="k on" data-n="1">central</td><td class="k"></td><td class="k"></td><td class="k"></td><td class="k"></td><td class="k"></td><td class="use">Technology and evidence scans</td></tr>
+      <tr><th scope="row">Simulate people who influence each other</th><td>Agent-based models, opinion dynamics, small-world networks, community detection</td><td class="k"></td><td class="k on" data-n="2">central</td><td class="k on" data-n="3">central</td><td class="k on" data-n="4">central</td><td class="k on" data-n="5">central</td><td class="k some" data-n="6">partly</td><td class="use">Diffusion of products, services and behavior</td></tr>
+      <tr><th scope="row">Model choice and learning under uncertainty</th><td>Discrete choice with latent classes, Bayesian belief updating</td><td class="k"></td><td class="k"></td><td class="k on" data-n="3">central</td><td class="k"></td><td class="k on" data-n="5">central</td><td class="k on" data-n="6">central</td><td class="use">Demand, pricing and acceptance studies</td></tr>
+      <tr><th scope="row">Turn surveys and open data into agents</th><td>WoON 2018 microdata, CBS statistics, fuzzy inference</td><td class="k"></td><td class="k"></td><td class="k some" data-n="3">partly</td><td class="k on" data-n="4">central</td><td class="k some" data-n="5">partly</td><td class="k some" data-n="6">partly</td><td class="use">Synthetic populations, segmentation</td></tr>
+      <tr><th scope="row">Write rules and procedures into a model</th><td>Quorums, supermajorities, proxies, consensus reaching</td><td class="k"></td><td class="k some" data-n="2">partly</td><td class="k on" data-n="3">central</td><td class="k on" data-n="4">central</td><td class="k"></td><td class="k on" data-n="6">central</td><td class="use">Governance and process design</td></tr>
+      <tr><th scope="row">Connect engineering models to behavior</th><td>EnergyPlus and EN ISO 13790 building models, cost and emission accounting, grid limits</td><td class="k"></td><td class="k"></td><td class="k"></td><td class="k"></td><td class="k on" data-n="5">central</td><td class="k on" data-n="6">central</td><td class="use">Infrastructure and energy-system planning</td></tr>
+      <tr><th scope="row">Represent strategic actors</th><td>Leader-follower supplier, offers chosen under budget and grid limits</td><td class="k"></td><td class="k"></td><td class="k"></td><td class="k"></td><td class="k on" data-n="5">central</td><td class="k on" data-n="6">central</td><td class="use">Market, tariff and program design</td></tr>
+      <tr><th scope="row">Find out what drives a result</th><td>Morris screening, Latin hypercube with random forests, ablations and component removal, factorial tests, Wilson intervals</td><td class="k"></td><td class="k on" data-n="2">central</td><td class="k on" data-n="3">central</td><td class="k on" data-n="4">central</td><td class="k on" data-n="5">central</td><td class="k on" data-n="6">central</td><td class="use">Testing any simulation before trusting it</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+  <div>
+    <h2 id="about-h">About me</h2>
+    <p>I am a computational researcher with an engineering background in automation and control. I trained at Tongji University in Shanghai and Nanyang Technological University in Singapore before starting my PhD in the Department of the Built Environment in Eindhoven, supervised by Qi Han and Dujuan Yang.</p>
+    <p>I designed, coded and analyzed the agent-based models in the thesis, and I am first author of every article here. I hold the models to a common standard: verify the code, test the uncertain settings, and state what a result depends on.</p>
+    <p>I work in Python, with NumPy, SciPy, pandas, scikit-learn, statsmodels and NetworkX, and I keep my projects under version control in Git.</p>
+  </div>
+  <div class="contact" id="contact">
+    <h3>Get in touch</h3>
+    <ul>{{ contact }}</ul>
+    <h3>Read the work</h3>
+    <ul>
+      <li><a href="{{ thesis_url }}" rel="noopener"><b>PhD thesis</b><span>Open access at TU/e</span></a></li>
+      <li><a href="resources.html#papers"><b>{{ article_count }}</b><span>All open access</span></a></li>
+      <li><a href="resources.html#code"><b>Model code</b><span>TU/e GitLab</span></a></li>
+      <li><a href="evidence.html"><b>Sources and evidence</b><span>Where each number comes from</span></a></li>
+    </ul>
+  </div>
+</section>

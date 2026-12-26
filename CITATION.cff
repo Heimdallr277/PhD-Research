@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "To cite this research, please cite the thesis or the article concerned."
+title: "PhD-Research: website of the doctoral research by Xinyi Mu"
+type: software
+authors:
+  - family-names: Mu
+    given-names: Xinyi
+    orcid: "https://orcid.org/0009-0002-5657-5068"
+    affiliation: "Eindhoven University of Technology"
+url: "https://heimdallr277.github.io/PhD-Research/"
+preferred-citation:
+  type: thesis
+  thesis-type: "PhD thesis"
+  title: "Collective Decision-Making in Energy Transitions: Modeling Socio-Technical Dynamics"
+  authors:
+    - family-names: Mu
+      given-names: Xinyi
+      orcid: "https://orcid.org/0009-0002-5657-5068"
+  institution:
+    name: "Eindhoven University of Technology"
+    city: Eindhoven
+    country: NL
+  year: 2026
+  isbn: "978-90-386-6866-6"
+  url: "https://research.tue.nl/p/en/research-outputs/collective-decision-making-in-energy-transitions-modeling-socio-t"

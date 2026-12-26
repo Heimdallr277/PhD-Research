@@ -1,0 +1,98 @@
+<section class="plate" id="explore" data-toc="Follow an offer" aria-labelledby="explore-h">
+  <h2 id="explore-h">From what is possible to what happens</h2>
+  <p class="how">A municipality offers support for heat pumps, solar panels and shared insulation. Select a picture to see how much of the potential CO₂ saving remains at that step.</p>
+  <p class="before">{{evidence:manuscript}} <span>The tonnes are results of the study. Each of the 40 homes stands for one fortieth of the technical potential. The roof and window colors illustrate the proportions. The model results below describe the community as a whole.</span></p>
+  <div class="demo" data-demo="program"><noscript><p>This picture needs JavaScript. The data table below holds the same numbers.</p></noscript></div>
+  <div class="fig-foot"><span class="source">Manuscript Section 4.2, Figure 3A</span>{{data:cascade}}</div>
+</section>
+
+{{ notice }}
+
+<section class="prose" id="problem" data-toc="The problem">
+  <h2>The problem</h2>
+  <p>A municipality that wants to speed up retrofits can offer grants. It cannot install anything itself, and it cannot change how an association votes. Between the offer and a renovated home lie several decisions. Can the household pay the upfront cost? Does it want the measure? If the walls and the roof are shared, does the association agree?</p>
+  <p>Representing all of this takes a lot of data. Leaving it out may lead to the wrong offer. The study asks which of these decisions a designer needs to represent, what a simpler model gets wrong, and when it is good enough.</p>
+</section>
+
+<section class="works" id="model" data-toc="How the model works">
+  <h2>How the model works</h2>
+  <p class="prose">Five levels are solved together.</p>
+  <ol class="levels retrofit-levels">
+    <li><i class="study-art scene-4" aria-hidden="true"></i><h3>Program designer</h3><p>Compares 91 ways to allocate a €50,000 budget across measures and income groups.</p></li>
+    <li><i class="study-art scene-5" aria-hidden="true"></i><h3>Neighborhood</h3><p>Checks the electricity demand of all homes, hour by hour, against what the local grid can carry.</p></li>
+    <li><i class="study-art scene-6" aria-hidden="true"></i><h3>Association</h3><p>Twelve apartment owners vote on shared insulation. Two thirds must say yes, and every owner must be able to pay the bill.</p></li>
+    <li><i class="study-art scene-7" aria-hidden="true"></i><h3>Household</h3><p>Has one account for private and shared investments, and chooses among the options it can pay for.</p></li>
+    <li><i class="study-art scene-8" aria-hidden="true"></i><h3>Building</h3><p>Hourly heat demand, equipment, bills and emissions for detached houses, row houses and apartments, calibrated to metered gas use.</p></li>
+  </ol>
+  {{eq:retrofit-choice}}
+  {{eq:ballot}}
+  <p class="prose">The levels interact. Better insulation changes what a private heat pump is worth. A shared bill uses up money a household would need for its own installation. And the designer has to reserve money before knowing how the association will vote.</p>
+  <p class="prose">The test is a comparison. A designer picks the best offer with a simple model or with the full one, and the full model then shows what each offer delivers. This is repeated for 100 synthetic communities of 40 owner households, and for changes in incomes, costs, rules and preferences: 2,740 planning runs in all.</p>
+</section>
+
+<section class="prose" id="findings" data-toc="What it shows">
+  <h2>What the model shows</h2>
+  <p>A designer who looks only at buildings expects to add 23.75 tonnes of savings a year and <a href="#fig-expected" data-mark="Only the buildings">adds 0.54</a>. One who also models households, and takes the association's approval for granted, <a href="#fig-expected" data-mark="Buildings and households">expects 6.00 and adds 1.88</a>. With the vote included, the expected and the obtained savings are the same, <a href="#fig-expected" data-mark="Buildings, households and the association">2.16 tonnes</a>, and more of the lowest incomes take part.</p>
+</section>
+
+{{fig:expected}}
+
+<section class="prose">
+  <p>The difference grows when one offer has to serve communities the designer has never seen, which is the usual situation. Offers chosen with the vote in mind then add 1.90 tonnes a year, against 0.67 without it.</p>
+  <p>The best offers rely on grants for the two lowest incomes. The national grant is paid after installation, so a household that cannot pay first cannot use it. A local grant in advance closes that gap, and participation in the lowest income group rises <a href="#fig-incomes" data-mark="EUR 20,000">from 3.4% to 40.1%</a>. These two groups receive 97% of the local grants. Without means-testing, the best offer adds about half as much.</p>
+</section>
+
+{{fig:incomes}}
+
+<section class="prose">
+  <p>Which parts does a designer need? Leaving out <a href="#fig-leftout" data-mark="Household finance">household finance</a> or the <a href="#fig-leftout" data-mark="Association's decision">association's decision</a> leads to clearly worse offers. Household preferences are the surprise. They remove the largest share of the technical potential, but they hardly change which offer is best, so a simple version of them is enough. <a href="#fig-leftout" data-mark="Last five together">Five simplifications together</a> cost 0.05 tonnes a year, about 2% of what the program adds.</p>
+</section>
+
+{{fig:leftout}}
+
+<section class="plate" id="rules" data-toc="Change the rule" aria-labelledby="rules-h">
+  <h2 id="rules-h">When the rule changes</h2>
+  <p class="how">Inclusion beyond about 40% depends on the association. Choose how the twelve apartment owners decide, and who lives there.</p>
+  <p class="before">{{evidence:manuscript}} <span>Means over 20 synthetic communities for each combination. The offer is chosen anew each time.</span></p>
+  <div class="demo" data-demo="rules"><noscript><p>This picture needs JavaScript. The data table below holds the same numbers.</p></noscript></div>
+  <div class="fig-foot"><span class="source">Manuscript Table B.3, Figure 6</span>{{data:rules}}</div>
+</section>
+
+<section class="works" id="contributions" data-toc="Contributions">
+  <h2>What it contributes</h2>
+  <ol class="layers">
+    <li><h3>One framework</h3><p>It couples a calibrated hourly building model, household finance and choice, and an association's vote with a rule for what owners can afford. Results are traced by income group.</p></li>
+    <li><h3>A test of simplicity</h3><p>It measures what a designer loses with a simpler model, in savings, in fairness and in false expectations, and shows when a simpler model is sufficient.</p></li>
+    <li><h3>A demonstration</h3><p>For the designer of a hypothetical municipal program, it shows how the links between levels change the recommended mix of grants.</p></li>
+  </ol>
+</section>
+
+<section class="prose" id="links" data-toc="Links to the thesis">
+  <h2>How it completes the thesis</h2>
+  <p>The thesis explains how shared decisions unfold. This study turns that knowledge around and asks how to design an offer, given that they will.</p>
+  <ul>
+    <li><a href="review.html">Study 1</a> set out decisions across levels. Here five of them are solved together.</li>
+    <li><a href="voting.html">Study 2</a> showed how neighbors shape support. Here peer support enters each household's choice.</li>
+    <li><a href="learning.html">Study 3</a> followed beliefs through ten meetings. Here one vote is calculated exactly, so that thousands of offers can be compared.</li>
+    <li><a href="delegation.html">Study 4</a> asked whose voice counts. Here the rule itself, and who can pay, decide whether shared work goes ahead.</li>
+    <li><a href="neighborhood.html">Study 5</a> coupled buildings, households and a supplier. Here the party that anticipates the response is a public one.</li>
+  </ul>
+</section>
+
+<section class="limits" id="limits" data-toc="What to keep in mind">
+  <h2>What to keep in mind</h2>
+  <ul>
+    <li>The community is synthetic and small, and only owners live in it. The program is hypothetical, so this does not evaluate an existing one.</li>
+    <li>Preferences and peer support are assumed. The building model is calibrated to metered gas use; the behavior has not been validated.</li>
+    <li>The full model is also the judge. The study shows which parts of this model can be simplified, not that the full model is right.</li>
+    <li>It covers a single round of decisions. Repeated votes and an offer that adapts after a rejection are left out.</li>
+    <li>Emissions are those of use. Embodied emissions are not counted.</li>
+  </ul>
+</section>
+
+<section class="mine" id="mine" data-toc="My part">
+  <h2>My part</h2>
+  <div><h3>Contribution</h3><p>First author. I designed the framework and developed the model.</p></div>
+  <div><h3>Skills used</h3><p>Hourly building energy modeling (EN ISO 13790) with calibration, household finance, discrete choice, exact voting probabilities, design under budget and grid limits, distributional analysis, component-removal tests, 53 implementation tests in Python.</p></div>
+  <div><h3>Where it is useful</h3><p>For municipalities and program designers, it shows which information to collect first: what owners can pay, whether they support shared work, and what that work costs.</p></div>
+</section>

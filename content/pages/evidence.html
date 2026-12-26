@@ -1,0 +1,17 @@
+<header class="plain-head">
+  <h1>Where the numbers come from</h1>
+  <p>Every result on this site points to a table, figure or section of the printed thesis or, for Study 6, of its manuscript. Five labels keep results apart from demonstrations.</p>
+</header>
+<section aria-label="Evidence labels">
+  <dl class="legend">{{ legend }}</dl>
+  <div class="prose">
+  <p>The simplified simulations were written for this site from the equations in the thesis, so that you can see a mechanism at work. They contain no survey data, no building-simulation data and no institutional code. Their numbers differ from the published ones. The preference data behind Study 4 comes from the WoON 2018 housing survey and is not shown here in any form.</p>
+  {{ drafts }}
+  </div>
+</section>
+<section>
+  <h2 id="ledger">Claims and sources</h2>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Claims and sources">
+  <table class="ledger"><thead><tr><th scope="col">Study</th><th scope="col">Statement or figure</th><th scope="col">Source</th><th scope="col">Kind of evidence</th></tr></thead><tbody>{{ claims }}</tbody></table>
+  </div>
+</section>

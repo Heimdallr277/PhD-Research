@@ -1,0 +1,70 @@
+{
+  "author": "Xinyi Mu",
+  "title": "Decisions no household can make alone",
+  "tagline": "Doctoral research on collective decision-making in energy transitions",
+  "description": "Six connected studies on how Dutch homeowner associations and neighborhoods reach, or miss, shared decisions about leaving natural gas. Doctoral research by Xinyi Mu, Eindhoven University of Technology, 2022-2026.",
+  "url": "https://heimdallr277.github.io/PhD-Research/",
+  "updated": "December 2026",
+  "profiles": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/xinyi-mu-357348254/",
+      "note": "Send me a message"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0002-5657-5068",
+      "note": "Publication record"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Heimdallr277",
+      "note": "Independent projects"
+    }
+  ],
+  "email": null,
+  "thesis": {
+    "title": "Collective Decision-Making in Energy Transitions: Modeling Socio-Technical Dynamics",
+    "detail": "PhD thesis, Eindhoven University of Technology, defended November 11, 2026. Bouwstenen 455. ISBN 978-90-386-6866-6.",
+    "supervisors": "Promotor Qi Han, copromotor Dujuan Yang",
+    "url": "https://research.tue.nl/p/en/research-outputs/collective-decision-making-in-energy-transitions-modeling-socio-t",
+    "cover": "assets/img/thesis-cover.webp"
+  },
+  "poster": {
+    "title": "Research poster",
+    "detail": "The four thesis models on one A1 sheet. The numbers for Model 4 are thesis results.",
+    "file": "assets/files/research-poster.pdf",
+    "preview": "assets/img/research-poster.webp"
+  },
+  "code": [
+    {
+      "title": "Social network model for heat pump adoption",
+      "study": "voting",
+      "detail": "The opinion-to-vote model of Study 2, in Python.",
+      "url": "https://gitlab.tue.nl/a4e/a4e-public/social_network_model_heat_pump_adoption"
+    },
+    {
+      "title": "Household heating adoption",
+      "study": null,
+      "detail": "An earlier adoption model: latent-class choice with neighbor effects, in Python with Mesa.",
+      "url": "https://gitlab.tue.nl/a4e/a4e-public/household_heating_adoption"
+    }
+  ],
+  "conference": [
+    {
+      "authors": "Mu, X., Yang, D., & Han, Q.",
+      "year": 2025,
+      "title": "An agent-based simulation of household heating adoption: Integrating Bayesian belief updating",
+      "venue": "Proceedings of the 2025 European Conference on Computing in Construction",
+      "doi": "10.35490/EC3.2025.191"
+    },
+    {
+      "authors": "Mu, X., Yang, D., & Han, Q.",
+      "year": 2024,
+      "title": "Transition dynamics in residential heating systems: An agent-based modeling approach",
+      "venue": "Proceedings of the 2024 European Conference on Computing in Construction",
+      "doi": "10.35490/EC3.2024.226"
+    }
+  ],
+  "films": []
+}

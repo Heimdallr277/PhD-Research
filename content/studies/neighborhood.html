@@ -1,0 +1,64 @@
+<section class="plate" id="explore" data-toc="Heat a street" aria-labelledby="explore-h">
+  <h2 id="explore-h">Eight terraces, one heat network</h2>
+  <p class="how">Set the prices and the supplier's rule, then let 52 homes decide over 25 rounds. The network is built only if enough homes are interested.</p>
+  <p class="before">{{evidence:simulation}} <span>It uses the equations and default settings of thesis Appendix 6-B on made-up dwellings. It contains no building-simulation data from the study, so its shares differ from the thesis.</span></p>
+  <div class="demo" data-demo="neighborhood"><noscript><p>This model needs JavaScript. The results of the study follow below.</p></noscript></div>
+</section>
+
+{{ notice }}
+
+<section class="prose" id="problem" data-toc="The problem">
+  <h2>The problem</h2>
+  <p>A heat pump is a private purchase. District heating exists only if enough neighbors connect. Households wait for the network, and the supplier waits for the households. Meanwhile every heat pump adds load to a grid with limited room. The best choice for one home depends on its walls and windows, its energy bill, and what the rest of the street does.</p>
+</section>
+
+<section class="works" id="model" data-toc="How the model works">
+  <h2>How the model works</h2>
+  <ol class="layers">
+    <li><h3>Buildings</h3><p>EnergyPlus simulations describe each of 52 terraced dwellings in Eindhoven under up to ten renovation packages: heat demand, peak load, costs, comfort and embodied emissions.</p></li>
+    <li><h3>Households</h3><p>Each home is an agent. It compares a heat pump, district heating and waiting, looks at its direct neighbors and the whole street, and revises its intention every round. The last round is binding.</p></li>
+    <li><h3>Supplier and grid</h3><p>The supplier offers heat only when current and interested homes pass a minimum. More demand brings a discount. The grid blocks new heat pumps once their joint peak exceeds its limit.</p></li>
+  </ol>
+  {{eq:utility}}
+  {{eq:viability}}
+</section>
+
+<section class="prose" id="findings" data-toc="What it shows">
+  <h2>What the model shows</h2>
+  <p>Under the default assumptions, district heating wins 87.7% of homes on average over 500 repeats. That number matters less than what it rests on. So each mechanism was switched off in turn.</p>
+</section>
+
+{{fig:ablation}}
+
+<section class="prose">
+  <p>The network appears only because the supplier counts homes that are still undecided but prefer district heating. If it waits for firm commitments, <a href="#fig-ablation" data-mark="Supplier ignores early interest">nobody can go first</a>. Adjusting the discount to demand <a href="#fig-ablation" data-mark="Fixed instead of adaptive discount">hardly matters</a>. Neighbor influence adds <a href="#fig-ablation" data-mark="No neighbor influence">about 25 points</a>, and the majority disappears <a href="#fig-ablation" data-mark="No bonus for an available network">without the assumed bonus</a> for a network that is certain to come.</p>
+</section>
+
+{{fig:regimes}}
+
+<section class="prose">
+  <p>Some inputs shift the outcome gradually. Others flip it. A <a href="#fig-regimes" data-mark="Heat tariff 60">higher heat tariff</a>, a <a href="#fig-regimes" data-mark="Minimum share to build 0.25">stricter entry threshold</a> or a <a href="#fig-regimes" data-mark="Carbon price 0.1">higher carbon price</a> can remove district heating altogether. When all inputs vary together, district heating is available in more than half of the repeats for only 10.5% of the 400 settings tested. The favorable default is one scenario among many and not a forecast for this street.</p>
+</section>
+
+{{fig:tradeoff}}
+
+<section class="prose">
+  <p>Under these prices <a href="#fig-tradeoff" data-mark="District heating">the cheaper option emits more</a>. Heat pumps are chosen by households that give extra weight to emissions, and partly by chance. If prices and carbon goals pointed the same way, this conflict would be smaller.</p>
+</section>
+
+<section class="limits" id="limits" data-toc="What to keep in mind">
+  <h2>What to keep in mind</h2>
+  <ul>
+    <li>Preferences and peer influence are assumed and were not estimated from residents.</li>
+    <li>Chance in individual choices explains 74% of the variation between repeats.</li>
+    <li>One neighborhood of terraced houses, one weather year, three choices. Gas boilers and hybrid heat pumps are not options.</li>
+    <li>The grid is a single limit for the street, not a network calculation.</li>
+  </ul>
+</section>
+
+<section class="mine" id="mine" data-toc="My part">
+  <h2>My part</h2>
+  <div><h3>Contribution</h3><p>First author, with R. Zhang, Dujuan Yang and Qi Han. I designed the coupling framework, wrote the agent-based model, and carried out the uncertainty, ablation and sensitivity analyses.</p></div>
+  <div><h3>Skills used</h3><p>Coupling building simulation to agent-based models, techno-economic and emission accounting, leader-follower logic, ablations under common random numbers, variance decomposition, Morris screening, spatial join-count statistics.</p></div>
+  <div><h3>Where it is useful</h3><p>For heat suppliers and municipalities, it suggests that registering interest early can matter more than fine-tuning discounts. This is a hypothesis to test, and it depends on contracts the model leaves out.</p></div>
+</section>

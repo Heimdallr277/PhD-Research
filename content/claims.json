@@ -1,0 +1,194 @@
+[
+ {
+  "study": "review",
+  "claim": "363 records identified, 84 studies included",
+  "source": "Thesis Figure 2.1",
+  "evidence": "published"
+ },
+ {
+  "study": "review",
+  "claim": "9 of 84 studies model deliberation, 3 model delegation, 9 concern heat",
+  "source": "Thesis Figure 2.2 (10.7%, 3.6%, 10.7% of 84)",
+  "evidence": "published"
+ },
+ {
+  "study": "review",
+  "claim": "Agent-based simulation is the most frequent method, 35 of 84",
+  "source": "Thesis Section 2.3.2",
+  "evidence": "published"
+ },
+ {
+  "study": "review",
+  "claim": "A search without the term agent* adds 39 relevant papers and leaves the main patterns in place",
+  "source": "Thesis Section 2.2 and Appendix 2-A",
+  "evidence": "published"
+ },
+ {
+  "study": "voting",
+  "claim": "Yes vote of 88% (leaders, early), 97% (random, early) and 95% (leaders, late). Early bad news ends the run in round 26, so there is no ballot and no yes share",
+  "source": "Thesis Table 3.9, Figure 3.9",
+  "evidence": "published"
+ },
+ {
+  "study": "voting",
+  "claim": "The gap between 97% and 88% is influenced by the network seed used (seed 42)",
+  "source": "Thesis Chapter 3, discussion of Scenarios 1 and 2",
+  "evidence": "published"
+ },
+ {
+  "study": "voting",
+  "claim": "The late campaign shifts average opinion by only about 0.05",
+  "source": "Thesis Section 3.5.2",
+  "evidence": "published"
+ },
+ {
+  "study": "voting",
+  "claim": "One of five communities stayed at 20% support while four passed two thirds",
+  "source": "Thesis Section 3.5.2, Scenario 1",
+  "evidence": "published"
+ },
+ {
+  "study": "voting",
+  "claim": "Leader advantage of +7.5, +5.0 and -2.5 points in scale-free, small-world and random networks",
+  "source": "Thesis Section 3.5.3",
+  "evidence": "published"
+ },
+ {
+  "study": "voting",
+  "claim": "Trust adjustment, information decay and learning rate carry more than 60% of the importance score",
+  "source": "Thesis Section 3.4.2",
+  "evidence": "published"
+ },
+ {
+  "study": "learning",
+  "claim": "Each owner's vote is drawn at random from a logit choice probability",
+  "source": "Thesis Section 4.3.2",
+  "evidence": "published"
+ },
+ {
+  "study": "learning",
+  "claim": "70 of 100 runs reach the majority with the staged process, 50 of 100 without; mean final approval 69.0% and 63.2%",
+  "source": "Thesis Table 4.8",
+  "evidence": "published"
+ },
+ {
+  "study": "learning",
+  "claim": "Leaving falls from 15.9% to 9.0%, joining from 23.8% to 19.8% per meeting",
+  "source": "Thesis Table 4.9",
+  "evidence": "published"
+ },
+ {
+  "study": "learning",
+  "claim": "Average final yes rate of financially driven owners rises from 62.5% to 78.4%",
+  "source": "Thesis Table 4.11",
+  "evidence": "published"
+ },
+ {
+  "study": "learning",
+  "claim": "The staged process stays ahead in all 27 cells of a joint test of trust, credibility and surprise settings, by 18 to 26 points",
+  "source": "Thesis Appendix 4-A.2.5",
+  "evidence": "published"
+ },
+ {
+  "study": "learning",
+  "claim": "With evidence-based instead of always-positive boards, success is 62%",
+  "source": "Thesis Appendix 4-A.3",
+  "evidence": "published"
+ },
+ {
+  "study": "delegation",
+  "claim": "Mean support 93.2% with delegation and consensus, 87.4% without delegation",
+  "source": "Thesis Table 5.8",
+  "evidence": "published"
+ },
+ {
+  "study": "delegation",
+  "claim": "With attendees held fixed, delegation adds 4.0 points (95% interval 0.5 to 7.5; d = 0.43; p = 0.026)",
+  "source": "Thesis Section 5.5.2",
+  "evidence": "published"
+ },
+ {
+  "study": "delegation",
+  "claim": "At 50% attendance that difference is 2.2 points and not statistically significant",
+  "source": "Thesis Appendix 5-C",
+  "evidence": "published"
+ },
+ {
+  "study": "delegation",
+  "claim": "Five interviews with association members supported the plausibility of the assumptions",
+  "source": "Thesis Section 5.3.2, Table 5.2",
+  "evidence": "published"
+ },
+ {
+  "study": "neighborhood",
+  "claim": "District heating reaches 87.7% on average over 500 repeats under the default assumptions",
+  "source": "Thesis Section 6.4.1",
+  "evidence": "thesis"
+ },
+ {
+  "study": "neighborhood",
+  "claim": "District heating never becomes available if the supplier ignores early interest",
+  "source": "Thesis Table 6.5",
+  "evidence": "thesis"
+ },
+ {
+  "study": "neighborhood",
+  "claim": "Chance in individual choices explains 74% of the variation between repeats",
+  "source": "Thesis Section 6.4.4",
+  "evidence": "thesis"
+ },
+ {
+  "study": "neighborhood",
+  "claim": "When all inputs vary together, district heating is available in more than half of the repeats for 10.5% of 400 settings",
+  "source": "Thesis Section 6.4.5",
+  "evidence": "thesis"
+ },
+ {
+  "study": "program-design",
+  "claim": "Of the technical potential of 29.6 tonnes of CO₂ a year, 32% is realized after household finance, household choice and the association's decision",
+  "source": "Manuscript Section 4.2",
+  "evidence": "manuscript"
+ },
+ {
+  "study": "program-design",
+  "claim": "The chosen offer adds 2.16 tonnes a year to the 7.29 tonnes that households would save without a local program",
+  "source": "Manuscript Section 4.2, Table 5",
+  "evidence": "manuscript"
+ },
+ {
+  "study": "program-design",
+  "claim": "Means-tested grants send 97% of local grant money to the two lowest income groups, which account for 82% of the savings the program adds",
+  "source": "Manuscript Section 4.3",
+  "evidence": "manuscript"
+ },
+ {
+  "study": "program-design",
+  "claim": "Without means-tested grants the best offer adds 1.14 tonnes a year, and 13.5% of the lowest income group takes part",
+  "source": "Manuscript Section 4.3, Table B.4",
+  "evidence": "manuscript"
+ },
+ {
+  "study": "program-design",
+  "claim": "One offer for populations the designer has not seen adds 1.90 tonnes a year when the association is represented and 0.67 when it is not",
+  "source": "Manuscript Table 6",
+  "evidence": "manuscript"
+ },
+ {
+  "study": "program-design",
+  "claim": "With the lowest incomes in the apartments, a majority rule and an association loan together raise their participation from 6.8% to 43.4%",
+  "source": "Manuscript Section 4.4, Table B.3",
+  "evidence": "manuscript"
+ },
+ {
+  "study": "program-design",
+  "claim": "A reduced model with five simplifications loses 0.05 tonnes a year, about 2% of what the program adds",
+  "source": "Manuscript Section 4.6",
+  "evidence": "manuscript"
+ },
+ {
+  "study": "program-design",
+  "claim": "The study uses 2,740 planning runs, 1,200 component-removal selections and 53 implementation tests",
+  "source": "Manuscript Table 4 and Section 4.1",
+  "evidence": "manuscript"
+ }
+]

@@ -1,0 +1,57 @@
+<section class="plate" id="explore" data-toc="Hold ten meetings" aria-labelledby="explore-h">
+  <h2 id="explore-h">Ten meetings, thirty owners</h2>
+  <p class="how">Each window is an owner, lit when that owner votes yes. Play the ten meetings, then compare a building where owners only have each other with one where the board shares information.</p>
+  <p class="before">{{evidence:simulation}} <span>The chances of changing sides between meetings are the ones the study found (thesis Table 4.9). Everything else is simplified: all owners are alike. The success rates therefore differ from the full model, where 50 and 70 of 100 associations succeed.</span></p>
+  <div class="demo" data-demo="learning"><noscript><p>This model needs JavaScript. The results of the study follow below.</p></noscript></div>
+</section>
+
+{{ notice }}
+
+<section class="prose" id="problem" data-toc="The problem">
+  <h2>The problem</h2>
+  <p>About 18% of Dutch homes are governed by a homeowner association. A plan to replace the boilers comes back meeting after meeting, and it needs a qualified majority. In between, owners hear from neighbors, see how the last vote went and receive new quotations. A yes in spring can be a no in autumn. Most models check a majority once and miss this.</p>
+</section>
+
+<section class="works" id="model" data-toc="How the model works">
+  <h2>How the model works</h2>
+  <p class="prose">Thirty owners vote on a heat pump up to ten times. The plan passes at 70%. Each owner has <b>tastes</b> that stay fixed and <b>beliefs</b> that move. Tastes come from a published choice experiment with four groups of households. Beliefs cover attributes such as cost, payback time, CO<sub>2</sub> savings, comfort and disruption, each with its own uncertainty.</p>
+  {{eq:bayes}}
+  {{eq:logit}}
+  <p class="prose"><b>A vote is a draw, not a verdict.</b> Tastes and beliefs give each owner a probability of voting yes, and the vote is then drawn from it. An owner can switch sides without having learned anything. A single changed vote therefore cannot be put down to learning. What the study compares is how often votes change with and without a board, over many paired runs.</p>
+  <h3 id="belief" style="margin-top:2.2rem">Try one owner</h3>
+  <p class="before">{{evidence:illustration}} <span>One belief about comfort, on a scale from 0 to 1. The numbers are chosen for display.</span></p>
+  <div class="demo" data-demo="belief"><noscript><p>This part needs JavaScript. The equations above say the same.</p></noscript></div>
+  <p class="prose">Two processes are compared. In the <b>baseline</b>, owners only have each other. In the <b>staged</b> process, the association first votes on insulation, and three board members who do not vote act as information hubs. They share more, they are more certain, and they are better connected.</p>
+</section>
+
+<section class="prose" id="findings" data-toc="What it shows">
+  <h2>What the model shows</h2>
+  <p>The staged process succeeds in <a href="#fig-components" data-mark="Full package">70 of 100 runs</a>, against <a href="#fig-components" data-mark="Baseline">50 for the baseline</a>. Average final approval rises from 63.2% to 69.0%. Taking the package apart shows that no single part does this alone. A board that is present but says little sends few signals, and more messages without clear content do not help. The insulation vote adds almost nothing on top of the board.</p>
+</section>
+
+{{fig:components}}
+
+<div class="fig-pair">{{fig:switching}}{{fig:classes}}</div>
+
+<section class="prose">
+  <p>The surprise is where the difference sits. Opponents do not join more often; they join a little less. Supporters leave less often, <a href="#fig-switching" data-mark="Supporters who leave">from 15.9% to 9.0%</a> per meeting. The largest gain is among financially driven owners, whose average final yes rate rises <a href="#fig-classes" data-mark="Financially driven">from 62.5% to 78.4%</a>. They are not against the plan, but in the baseline their support is uncertain.</p>
+  <p>The gap survives demanding tests. Across 27 combinations of trust, credibility and reaction strength, the staged process stays 18 to 26 points ahead. It shrinks, without disappearing, when boards judge the evidence for themselves instead of always supporting the plan: success is then 62%.</p>
+</section>
+
+<section class="limits" id="limits" data-toc="What to keep in mind">
+  <h2>What to keep in mind</h2>
+  <ul>
+    <li>Tastes come from one published choice study, not from owners voting on this plan.</li>
+    <li>Votes are drawn from probabilities. Part of the switching is chance, and the study does not separate that part from learning.</li>
+    <li>The link between lower switching and success is a hypothesis the model produces. Switching was not varied on its own.</li>
+    <li>The staged and baseline cases differ in what information is available. They do not test one order of steps against another.</li>
+    <li>Subsidies and loans are not part of the comparison.</li>
+  </ul>
+</section>
+
+<section class="mine" id="mine" data-toc="My part">
+  <h2>My part</h2>
+  <div><h3>Contribution</h3><p>First author. I designed the model, embedded the choice estimates in the agents, wrote the code, and set up the component, transition and sensitivity analyses, with supervision from Dujuan Yang and Qi Han.</p></div>
+  <div><h3>Skills used</h3><p>Bayesian updating, latent-class discrete choice, agent-based modeling in Python, factorial and build-up experiments, Wilson intervals, paired runs, Morris screening.</p></div>
+  <div><h3>Where it is useful</h3><p>For boards, property managers and energy coaches, it suggests watching who leaves the yes camp and why, as well as counting the noes.</p></div>
+</section>

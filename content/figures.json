@@ -1,0 +1,1220 @@
+{
+ "prisma": {
+  "study": "review",
+  "type": "flow",
+  "evidence": "published",
+  "title": "From 363 records to 84 studies",
+  "caption": "The search covers 2015 to April 2025. Each bar shows how many records reached a stage. Its pale tip shows how many were removed just before it.",
+    "insight": "84 of 363 records ({share}) made it into the review. Select a stage to see how many of the records reached it.",
+  "source": "Thesis Figure 2.1",
+  "columns": [
+   "Stage",
+   "Records",
+   "Removed next",
+   "Why"
+  ],
+  "rows": [
+   [
+    "Identified",
+    363,
+    166,
+    "Duplicates and non-English"
+   ],
+   [
+    "Title screened",
+    197,
+    24,
+    "Title out of scope"
+   ],
+   [
+    "Abstract screened",
+    173,
+    59,
+    "Abstract out of scope"
+   ],
+   [
+    "Full text assessed",
+    114,
+    30,
+    "No energy context, not collective, or purely technical"
+   ],
+   [
+    "Included",
+    84,
+    null,
+    ""
+   ]
+  ],
+  "sources": [
+   [
+    "Web of Science",
+    134
+   ],
+   [
+    "Scopus",
+    150
+   ],
+   [
+    "ScienceDirect",
+    79
+   ]
+  ]
+ },
+ "field": {
+  "study": "review",
+  "type": "table",
+  "evidence": "published",
+  "title": "How the 84 studies were coded",
+  "caption": "A study could carry up to two labels per dimension, and some carried none, so the counts do not sum to 84.",
+  "source": "Thesis Figure 2.2; counts are the printed percentages of 84",
+  "columns": [
+   "Dimension",
+   "Category",
+   "Studies",
+   "Share"
+  ],
+  "rows": [
+   [
+    "Energy setting",
+    "Community energy and P2P trading",
+    32,
+    "38.1%"
+   ],
+   [
+    "Energy setting",
+    "PV and battery",
+    19,
+    "22.6%"
+   ],
+   [
+    "Energy setting",
+    "Thermal and district heating",
+    9,
+    "10.7%"
+   ],
+   [
+    "Energy setting",
+    "Mobility and EV charging",
+    6,
+    "7.1%"
+   ],
+   [
+    "Energy setting",
+    "Microgrids and smart villages",
+    6,
+    "7.1%"
+   ],
+   [
+    "Energy setting",
+    "Large-scale planning",
+    6,
+    "7.1%"
+   ],
+   [
+    "Energy setting",
+    "Demand response",
+    4,
+    "4.8%"
+   ],
+   [
+    "Energy setting",
+    "Energy efficiency and retrofit",
+    4,
+    "4.8%"
+   ],
+   [
+    "Energy setting",
+    "Hydro and water-energy nexus",
+    3,
+    "3.6%"
+   ],
+   [
+    "Decision mode",
+    "Emergent coordination and learning",
+    31,
+    "36.9%"
+   ],
+   [
+    "Decision mode",
+    "Market-based and trading",
+    20,
+    "23.8%"
+   ],
+   [
+    "Decision mode",
+    "Participatory deliberation",
+    9,
+    "10.7%"
+   ],
+   [
+    "Decision mode",
+    "Strategic game and bargaining",
+    8,
+    "9.5%"
+   ],
+   [
+    "Decision mode",
+    "Delegated and representative",
+    3,
+    "3.6%"
+   ],
+   [
+    "Modeling method",
+    "Agent-based simulation",
+    35,
+    "41.7%"
+   ],
+   [
+    "Modeling method",
+    "Multi-agent and reinforcement learning",
+    16,
+    "19.0%"
+   ],
+   [
+    "Modeling method",
+    "Game-theoretic and evolutionary",
+    12,
+    "14.3%"
+   ],
+   [
+    "Modeling method",
+    "Qualitative and empirical designs",
+    10,
+    "11.9%"
+   ],
+   [
+    "Modeling method",
+    "Optimization and heuristics",
+    9,
+    "10.7%"
+   ],
+   [
+    "Modeling method",
+    "Decision-support systems",
+    6,
+    "7.1%"
+   ],
+   [
+    "Social factor",
+    "Value preferences and motivations",
+    22,
+    "26.2%"
+   ],
+   [
+    "Social factor",
+    "Peer influence and social norms",
+    17,
+    "20.2%"
+   ],
+   [
+    "Social factor",
+    "Equity and justice",
+    16,
+    "19.0%"
+   ],
+   [
+    "Social factor",
+    "Stakeholder collaboration and governance",
+    15,
+    "17.9%"
+   ],
+   [
+    "Social factor",
+    "Risk attitudes and uncertainty",
+    15,
+    "17.9%"
+   ],
+   [
+    "Social factor",
+    "Strategic behavior",
+    14,
+    "16.7%"
+   ],
+   [
+    "Social factor",
+    "Information and knowledge diffusion",
+    10,
+    "11.9%"
+   ],
+   [
+    "Social factor",
+    "Trust",
+    7,
+    "8.3%"
+   ]
+  ]
+ },
+ "miced": {
+  "study": "review",
+  "type": "coverage",
+  "evidence": "published",
+  "title": "Where the thesis models sit in the MICED framework",
+  "caption": "MICED (Multi-Scale Integrated Collective-Energy Decision) stacks five layers between single actors and the wider transition. Each later model fills in part of it.",
+  "source": "Thesis Figure 2.4 and Section 7.2.5",
+  "columns": [
+   "Layer",
+   "Scale",
+   "Study 2",
+   "Study 3",
+   "Study 4",
+   "Study 5"
+  ],
+  "rows": [
+   [
+    "Transition",
+    "Macro",
+    "",
+    "",
+    "",
+    "Prices as scenario conditions"
+   ],
+   [
+    "Market and institutions",
+    "Meso",
+    "",
+    "",
+    "Quorum, proxies, consensus rules",
+    "Heat supplier and tariffs"
+   ],
+   [
+    "Technical infrastructure",
+    "Meso",
+    "",
+    "",
+    "",
+    "Buildings, heat network, grid limit"
+   ],
+   [
+    "Social network",
+    "Micro",
+    "Trust, peers, news",
+    "Neighbors' votes, board hubs",
+    "",
+    "Neighbor influence"
+   ],
+   [
+    "Agents",
+    "Micro",
+    "Opinions and decision styles",
+    "Beliefs and tastes",
+    "",
+    "Costs and preferences"
+   ]
+  ]
+ },
+ "scenarios": {
+  "study": "voting",
+  "type": "scenarios",
+  "evidence": "published",
+  "title": "Four information campaigns, one heating proposal",
+  "caption": "Each line is one simulated neighborhood of 40 households over 150 rounds. Triangles mark when the message arrives. These are single illustrative runs with one fixed network seed, so small gaps between them should not be read as a ranking.",
+  "source": "Thesis Tables 3.8 and 3.9, Figure 3.9",
+  "columns": [
+   "Campaign",
+   "First hearers",
+   "Rounds of message",
+   "Message",
+   "Yes vote",
+   "Ended at round"
+  ],
+  "rows": [
+   [
+    "Leaders, early",
+    "5 community leaders",
+    "10, 15",
+    "positive",
+    88,
+    150
+   ],
+   [
+    "Random households, early",
+    "5 random households",
+    "10, 15",
+    "positive",
+    97,
+    150
+   ],
+   [
+    "Leaders, late",
+    "5 community leaders",
+    "120, 125",
+    "positive",
+    95,
+    150
+   ],
+   [
+    "Leaders, early, bad news",
+    "5 community leaders",
+    "10, 15",
+    "negative",
+    null,
+    26
+   ]
+  ]
+ },
+ "topology": {
+  "study": "voting",
+  "type": "pairs",
+  "evidence": "published",
+  "title": "Whether leaders help depends on the network",
+  "caption": "The same early positive message in three kinds of network, 40 households each. Leader advantage is the yes vote with leaders informed first minus the yes vote with random households informed first.",
+  "source": "Thesis Section 3.5.3",
+  "columns": [
+   "Network",
+   "Yes vote",
+   "Leader advantage, points"
+  ],
+  "rows": [
+   [
+    "Scale-free (a few hubs)",
+    82.5,
+    7.5
+   ],
+   [
+    "Small-world (tight local ties)",
+    75.0,
+    5.0
+   ],
+   [
+    "Random",
+    77.5,
+    -2.5
+   ]
+  ]
+ },
+ "components": {
+  "study": "learning",
+  "type": "components",
+  "evidence": "published",
+  "title": "One part is not enough, the combination is",
+  "caption": "Share of 100 simulated associations that reach the 70% majority within ten meetings, with 95% Wilson intervals. Filled marks show which parts of the staged process are switched on.",
+  "source": "Thesis Table 4.10",
+  "columns": [
+   "Scenario",
+   "Success",
+   "Low",
+   "High",
+   "Insulation step",
+   "Board hubs",
+   "More information",
+   "Lower uncertainty",
+   "Central position"
+  ],
+  "rows": [
+   [
+    "Baseline",
+    50,
+    40.4,
+    59.6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Insulation only",
+    52,
+    42.3,
+    61.5,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Board hubs only",
+    50,
+    40.4,
+    59.6,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    "Board and more information",
+    46,
+    36.6,
+    55.7,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   [
+    "Board and lower uncertainty",
+    49,
+    39.4,
+    58.6,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    "Board and central position",
+    48,
+    38.5,
+    57.7,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   [
+    "All board parts",
+    71,
+    61.5,
+    79.0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    "Full package",
+    70,
+    60.4,
+    78.1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ]
+ },
+ "switching": {
+  "study": "learning",
+  "type": "camps",
+  "evidence": "published",
+  "title": "Supporters leave less often",
+  "caption": "Chance that an owner votes differently from one meeting to the next, over 500 paired runs (meetings 2 to 5). Both kinds of switching fall. The drop in leaving exceeds the drop in joining by 2.8 points (95% interval 2.1 to 3.5). Votes are drawn from probabilities, so part of every rate is chance.",
+  "source": "Thesis Table 4.9, common window",
+  "columns": [
+   "Switch",
+   "Baseline",
+   "Board-mediated"
+  ],
+  "rows": [
+   [
+    "Opponents who join",
+    23.8,
+    19.8
+   ],
+   [
+    "Supporters who leave",
+    15.9,
+    9.0
+   ]
+  ],
+  "unit": "%"
+ },
+ "classes": {
+  "study": "learning",
+  "type": "slopes",
+  "evidence": "published",
+  "title": "The largest gain is among financially driven owners",
+  "caption": "Average final yes rate by preference group across 100 runs. Class names follow the choice study the preferences come from.",
+  "source": "Thesis Section 4.4.2 and Table 4.11",
+  "columns": [
+   "Group",
+   "Baseline",
+   "Board-mediated"
+  ],
+  "rows": [
+   [
+    "Policy-driven environmentalists",
+    98.9,
+    99.9
+   ],
+   [
+    "Comfort-driven rationalists",
+    91.4,
+    94.8
+   ],
+   [
+    "Financially driven",
+    62.5,
+    78.4
+   ],
+   [
+    "Erratic choosers",
+    10.7,
+    9.4
+   ]
+  ],
+  "unit": "%",
+  "highlight": "Financially driven"
+ },
+ "procedures": {
+  "study": "delegation",
+  "type": "procedures",
+  "evidence": "published",
+  "title": "Support for the winning option under each procedure",
+  "caption": "Mean and range over Monte Carlo runs with 65% average attendance. Without delegation, support counts only the votes of those present. District heating won every run.",
+    "insight": "Each line spans the lowest to the highest run. The vertical stroke marks the mean. Select a row to compare the same attendance setting across rules.",
+  "source": "Thesis Table 5.8",
+  "columns": [
+   "Procedure",
+   "Mean support",
+   "Lowest",
+   "Highest",
+   "Runs"
+  ],
+  "rows": [
+   [
+    "Everyone attends, consensus",
+    98.0,
+    null,
+    null,
+    null
+   ],
+   [
+    "Delegation, consensus",
+    93.2,
+    80.0,
+    100.0,
+    50
+   ],
+   [
+    "No delegation, consensus",
+    87.4,
+    71.9,
+    100.0,
+    50
+   ],
+   [
+    "Delegation, Condorcet",
+    80.9,
+    74.0,
+    90.0,
+    20
+   ],
+   [
+    "Delegation, direct vote",
+    80.7,
+    78.0,
+    84.0,
+    20
+   ],
+   [
+    "Everyone attends, Condorcet",
+    70.0,
+    null,
+    null,
+    null
+   ],
+   [
+    "No delegation, direct vote",
+    67.7,
+    62.5,
+    71.9,
+    20
+   ]
+  ],
+  "unit": "%",
+  "highlight": "Delegation, consensus",
+  "domain": [
+   55,
+   100
+  ],
+  "note": "Full-attendance rows are single deterministic benchmarks."
+ },
+ "optionspace": {
+  "study": "delegation",
+  "type": "slip",
+  "evidence": "published",
+  "title": "Without a middle option, agreement slips",
+  "caption": "Mean support for the winner when the balanced option is taken away. In the two-option case the winner changes from run to run.",
+    "insight": "With just the boiler and heat pump 1, the mean with delegation barely clears 70%. The mean without delegation falls below it.",
+  "source": "Thesis Table C6",
+  "columns": [
+   "Options on the table",
+   "Without delegation",
+   "With delegation",
+   "Winner"
+  ],
+  "rows": [
+   [
+    "All four options",
+    87.4,
+    93.2,
+    "District heating, every run"
+   ],
+   [
+    "District heating removed",
+    80.8,
+    83.7,
+    "Heat pump 2, every run"
+   ],
+   [
+    "Boiler or heat pump 1 only",
+    59.0,
+    70.6,
+    "Boiler in 40 of 50 delegated runs"
+   ]
+  ],
+  "unit": "%",
+  "domain": [
+   50,
+   100
+  ],
+  "threshold": 70,
+  "threshold_label": "70% majority"
+ },
+ "ablation": {
+  "study": "neighborhood",
+  "type": "ablation",
+  "evidence": "thesis",
+  "title": "What the district-heating majority rests on",
+  "caption": "Mean final share of district heating when one mechanism or assumption is changed, over 200 paired repeats. Bars run to the full model. The 95% intervals reach about 2 points either way at most and are listed in the data.",
+  "source": "Thesis Table 6.5",
+  "columns": [
+   "Variant",
+   "District heating share",
+   "Low",
+   "High"
+  ],
+  "rows": [
+   [
+    "Full model",
+    87.2,
+    86.3,
+    88.1
+   ],
+   [
+    "No environmental preferences",
+    99.8,
+    99.7,
+    99.9
+   ],
+   [
+    "Fixed instead of adaptive discount",
+    87.3,
+    86.5,
+    88.2
+   ],
+   [
+    "Identical buildings",
+    87.2,
+    86.4,
+    88.0
+   ],
+   [
+    "No tariff discount",
+    84.1,
+    83.1,
+    85.1
+   ],
+   [
+    "No neighbor influence",
+    62.0,
+    61.1,
+    63.0
+   ],
+   [
+    "No bonus for an available network",
+    48.4,
+    46.4,
+    50.5
+   ],
+   [
+    "Supplier ignores early interest",
+    0,
+    0,
+    0
+   ]
+  ],
+  "unit": "%",
+  "highlight": "Supplier ignores early interest",
+  "domain": [
+   0,
+   100
+  ],
+  "reference": 87.2,
+  "reference_label": "Full model"
+ },
+ "regimes": {
+  "study": "neighborhood",
+  "type": "sweeps",
+  "evidence": "thesis",
+  "title": "Three inputs that flip the outcome",
+  "caption": "Mean final share of district heating as one input changes and the rest stay at their defaults, 50 paired repeats per value. The marked value is the default. The default tariff is far below the 2025 regulated maximum of about 158 euros per MWh.",
+  "source": "Thesis Table 6.4",
+  "columns": [
+   "Input",
+   "Value",
+   "District heating share"
+  ],
+  "rows": [
+   [
+    "Heat tariff, euros per MWh",
+    20,
+    0
+   ],
+   [
+    "Heat tariff, euros per MWh",
+    40,
+    87
+   ],
+   [
+    "Heat tariff, euros per MWh",
+    60,
+    38
+   ],
+   [
+    "Heat tariff, euros per MWh",
+    80,
+    2.5
+   ],
+   [
+    "Heat tariff, euros per MWh",
+    100,
+    0
+   ],
+   [
+    "Minimum share to build",
+    0.1,
+    87
+   ],
+   [
+    "Minimum share to build",
+    0.15,
+    86
+   ],
+   [
+    "Minimum share to build",
+    0.25,
+    42
+   ],
+   [
+    "Minimum share to build",
+    0.3,
+    12
+   ],
+   [
+    "Minimum share to build",
+    0.4,
+    0
+   ],
+   [
+    "Carbon price, euros per kg",
+    0,
+    99.8
+   ],
+   [
+    "Carbon price, euros per kg",
+    0.05,
+    87
+   ],
+   [
+    "Carbon price, euros per kg",
+    0.1,
+    0
+   ]
+  ],
+  "defaults": {
+   "Heat tariff, euros per MWh": 40,
+   "Minimum share to build": 0.1,
+   "Carbon price, euros per kg": 0.05
+  }
+ },
+ "tradeoff": {
+  "study": "neighborhood",
+  "type": "bars2",
+  "evidence": "thesis",
+  "title": "Cheaper to run, dirtier to run",
+  "caption": "Mean yearly cost of each option over all 52 homes, and mean yearly emissions of the homes that chose it. One illustrative run under the default prices and emission factors.",
+  "source": "Thesis Sections 6.4.3 and 6.6, Table 6.3",
+  "columns": [
+   "Option",
+   "Cost, euros per year",
+   "Emissions, kg CO2 per year"
+  ],
+  "rows": [
+   [
+    "District heating",
+    1764,
+    2263
+   ],
+   [
+    "Heat pump",
+    2567,
+    1146
+   ]
+  ]
+ },
+ "cascade": {
+  "study": "program-design",
+  "evidence": "manuscript",
+  "type": "table",
+  "title": "What remains of the technical potential",
+  "caption": "Savings of the offer chosen by the full model, as each decision is added in turn. Means over 100 synthetic populations.",
+  "source": "Manuscript Section 4.2, Figure 3A",
+  "columns": [
+   "Step",
+   "Savings that remain, t CO₂ per year",
+   "Lost in this step, % of the potential"
+  ],
+  "rows": [
+   [
+    "Technical potential",
+    29.6,
+    null
+   ],
+   [
+    "After household finance",
+    25.7,
+    13
+   ],
+   [
+    "After household choice",
+    11.8,
+    47
+   ],
+   [
+    "After the association's decision",
+    9.5,
+    8
+   ],
+   [
+    "For comparison: without a local program",
+    7.29,
+    null
+   ]
+  ]
+ },
+ "expected": {
+  "study": "program-design",
+  "evidence": "manuscript",
+  "type": "expected",
+  "title": "Leave out a decision, and the plan expects too much",
+  "caption": "Offers chosen with three levels of detail and then judged by the full model. An open ring is what the designer expects, a filled disc what is obtained. Means over 100 synthetic populations.",
+  "source": "Manuscript Table 5, Figure 3B and C",
+  "columns": [
+   "What the designer takes into account",
+   "Extra savings expected, t CO₂ per year",
+   "Extra savings obtained, t CO₂ per year",
+   "Low",
+   "High",
+   "Lowest incomes taking part, expected, %",
+   "Lowest incomes taking part, obtained, %"
+  ],
+  "rows": [
+   [
+    "Only the buildings",
+    23.75,
+    0.54,
+    0.48,
+    0.6,
+    100.0,
+    6.4
+   ],
+   [
+    "Buildings and households",
+    6.0,
+    1.88,
+    1.78,
+    1.98,
+    59.0,
+    31.9
+   ],
+   [
+    "Buildings, households and the association",
+    2.16,
+    2.16,
+    2.09,
+    2.24,
+    40.1,
+    40.1
+   ]
+  ],
+  "note": "Extra savings are those on top of the 7.29 tonnes a year that households would save without a local program. Low and high give the 95% interval of the obtained savings.",
+  "highlight": "Buildings, households and the association"
+ },
+ "incomes": {
+  "study": "program-design",
+  "evidence": "manuscript",
+  "type": "slopes",
+  "title": "The offer reaches the lowest incomes",
+  "caption": "Share of households that carry out at least one measure, without a local program and under the offer chosen by the full model. Five income profiles of eight households each.",
+  "source": "Manuscript Section 4.3, Figure 4A",
+  "columns": [
+   "Yearly disposable income",
+   "No local program",
+   "With the chosen offer"
+  ],
+  "rows": [
+   [
+    "EUR 20,000",
+    3.4,
+    40.1
+   ],
+   [
+    "EUR 32,000",
+    41.9,
+    54.1
+   ],
+   [
+    "EUR 45,000",
+    45.5,
+    49.0
+   ],
+   [
+    "EUR 62,000",
+    45.8,
+    49.0
+   ],
+   [
+    "EUR 95,000",
+    46.4,
+    49.7
+   ]
+  ],
+  "unit": "%",
+  "highlight": "EUR 20,000"
+ },
+ "leftout": {
+  "study": "program-design",
+  "evidence": "manuscript",
+  "type": "leftout",
+  "title": "Two decisions a designer cannot leave out",
+  "caption": "Savings lost when one part is left out while choosing the offer, and the offer is then judged by the full model. Discs are means over 100 synthetic populations, bars their 95% intervals.",
+  "source": "Manuscript Table B.6, Figure 8A",
+  "columns": [
+   "Part left out or simplified",
+   "Savings lost, t CO₂ per year",
+   "Low",
+   "High",
+   "Best offer changes, of 100 populations"
+  ],
+  "rows": [
+   [
+    "Household finance",
+    0.34,
+    0.24,
+    0.43,
+    57
+   ],
+   [
+    "Association's decision",
+    0.28,
+    0.21,
+    0.35,
+    59
+   ],
+   [
+    "Calibration to metered gas",
+    0.11,
+    0.07,
+    0.15,
+    34
+   ],
+   [
+    "Hourly electricity balance",
+    0.06,
+    0.04,
+    0.09,
+    36
+   ],
+   [
+    "Household preferences",
+    0.05,
+    0.03,
+    0.07,
+    31
+   ],
+   [
+    "Differences in bank deposits",
+    0.02,
+    0.01,
+    0.04,
+    20
+   ],
+   [
+    "Peer support",
+    0.02,
+    0.01,
+    0.04,
+    14
+   ],
+   [
+    "Weather of the actual year",
+    0.02,
+    0.01,
+    0.03,
+    12
+   ],
+   [
+    "Timing of the national grant",
+    0.01,
+    0.01,
+    0.02,
+    16
+   ],
+   [
+    "Individual preference weights",
+    0.01,
+    0.0,
+    0.02,
+    11
+   ],
+   [
+    "Last five together",
+    0.05,
+    0.02,
+    0.07,
+    23
+   ]
+  ],
+  "highlight": 2
+ },
+ "rules": {
+  "study": "program-design",
+  "evidence": "manuscript",
+  "type": "table",
+  "title": "The association's rule and the incomes in the apartments",
+  "caption": "Outcomes of the offer chosen by the full model.",
+  "source": "Manuscript Table B.3, Figure 6",
+  "columns": [
+   "Rule for shared work",
+   "Incomes in the apartments",
+   "Extra savings, t CO₂ per year",
+   "Low",
+   "High",
+   "Chance that shared work is approved, %",
+   "Lowest incomes taking part, %",
+   "Apartments with a measure, %"
+  ],
+  "rows": [
+   [
+    "Two thirds of all owners",
+    "Mixed",
+    2.19,
+    2.01,
+    2.37,
+    10.3,
+    40.2,
+    25.7
+   ],
+   [
+    "Two thirds of all owners",
+    "Lowest",
+    0.84,
+    0.65,
+    1.02,
+    6.1,
+    6.8,
+    13.0
+   ],
+   [
+    "Two thirds of all owners",
+    "Highest",
+    2.4,
+    2.31,
+    2.49,
+    0.0,
+    55.8,
+    22.3
+   ],
+   [
+    "Majority of votes cast",
+    "Mixed",
+    2.88,
+    2.66,
+    3.11,
+    34.9,
+    37.7,
+    45.5
+   ],
+   [
+    "Majority of votes cast",
+    "Lowest",
+    1.09,
+    0.7,
+    1.47,
+    11.5,
+    12.0,
+    17.9
+   ],
+   [
+    "Majority of votes cast",
+    "Highest",
+    2.56,
+    2.42,
+    2.69,
+    14.9,
+    43.5,
+    33.7
+   ],
+   [
+    "Two thirds, with a loan",
+    "Mixed",
+    2.18,
+    2.04,
+    2.32,
+    8.1,
+    41.7,
+    23.6
+   ],
+   [
+    "Two thirds, with a loan",
+    "Lowest",
+    1.39,
+    1.31,
+    1.47,
+    22.7,
+    23.2,
+    27.3
+   ],
+   [
+    "Two thirds, with a loan",
+    "Highest",
+    2.4,
+    2.31,
+    2.49,
+    0.0,
+    55.8,
+    22.3
+   ],
+   [
+    "Majority, with a loan",
+    "Mixed",
+    2.79,
+    2.6,
+    2.97,
+    29.7,
+    38.9,
+    40.9
+   ],
+   [
+    "Majority, with a loan",
+    "Lowest",
+    2.36,
+    2.26,
+    2.46,
+    43.3,
+    43.4,
+    46.4
+   ],
+   [
+    "Majority, with a loan",
+    "Highest",
+    2.58,
+    2.43,
+    2.72,
+    17.0,
+    41.3,
+    35.3
+   ]
+  ]
+ }
+}

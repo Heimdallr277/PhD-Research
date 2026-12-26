@@ -1,0 +1,61 @@
+<section class="plate" id="explore" data-toc="Run a campaign" aria-labelledby="explore-h">
+  <h2 id="explore-h">Run a campaign</h2>
+  <p class="how">Who hears the news first, and does it arrive in time to change a vote? Try a campaign. Switch from community colors to opinions, or select one of the 40 homes to trace its contacts.</p>
+  <p class="before">{{evidence:simulation}} <span>These are synthetic households. The published campaigns returned 88%, 97% and 95% yes votes. This smaller demonstration uses matched random draws across settings. The contacts in the network are those of the model, and only the positions are chosen for the picture. A discussion that ends without a ballot is counted separately.</span></p>
+  <div class="demo" data-demo="voting"><noscript><p>This model needs JavaScript. The results of the study follow below.</p></noscript></div>
+</section>
+
+{{ notice }}
+
+<section class="prose" id="problem" data-toc="The problem">
+  <h2>The problem</h2>
+  <p>A district-heating network needs many homes to sign up. Whether a neighborhood gets there depends on talk: over the fence, in a group chat, at an information evening. Opinion models describe how such views drift and cluster, and then stop before anyone decides. Adoption models jump straight to the decision. This study connects the two.</p>
+</section>
+
+<section class="works" id="model" data-toc="How the model works">
+  <h2>How the model works</h2>
+  <ol class="layers">
+    <li><h3>Opinion</h3><p>Forty households talk with neighbors on a small-world network. They respond to views close to their own, feel pressure from the local majority, and pick up news that fades with distance and time.</p></li>
+    <li><h3>Intention</h3><p>An opinion above 0.6 slowly builds a commitment to vote yes. Below it, the commitment drains away. Agreement nearby speeds this up.</p></li>
+    <li><h3>Vote</h3><p>At round 150 a household votes yes if its commitment is at least 0.90 and its opinion exceeded 0.6 in at least eight of the last ten rounds.</p></li>
+  </ol>
+  <p class="prose">Households differ in how they decide. <b>Deliberative</b> ones weigh evidence, <b>social comparers</b> watch their peers, <b>repeaters</b> trust their own past, and <b>imitators</b> follow the trend. Trust between two neighbors grows when they agree and fades when they do not, so the network changes along with the opinions.</p>
+  {{eq:relative-agreement}}
+  {{eq:vote-rule}}
+</section>
+
+<section class="prose" id="findings" data-toc="What it shows">
+  <h2>What the model shows</h2>
+  <p>All three campaigns with good news end in a clear yes vote: <a href="#fig-scenarios" data-mark="Leaders, early">88%</a> when five community leaders hear it first, <a href="#fig-scenarios" data-mark="Random households, early">97%</a> when five random households do, and <a href="#fig-scenarios" data-mark="Leaders, late">95%</a> when leaders hear it just before the ballot. Each number is one run with one network seed, and the thesis notes that the seed plays a part in the gap between 97% and 88%. It is a reason to test, not a ranking.</p>
+</section>
+
+{{fig:scenarios}}
+
+<section class="prose">
+  <p>The average can hide a divided neighborhood. In the early leader campaign, four of five communities passed two thirds support and the fifth stayed at 20%. The model picks as leader the best connected household inside each community, so a leader may mostly reach people who already agree.</p>
+  <p>Good news just before the vote moved the average opinion by only about 0.05, but it tipped households that were already close. Early bad news did the opposite. Support collapsed, and <a href="#fig-scenarios" data-mark="Leaders, early, bad news">in round 26</a> the model ended the discussion. No ballot was held, so this campaign has no yes share to compare.</p>
+</section>
+
+{{fig:topology}}
+
+<section class="prose">
+  <p>The leader result does not hold everywhere. In a separate test with a sparser small-world network, informing leaders first did help, by <a href="#fig-topology" data-mark="Small-world">five points</a>. It helped most in networks with <a href="#fig-topology" data-mark="Scale-free">a few strong hubs</a> and not at all in <a href="#fig-topology" data-mark="Random">random ones</a>. The safe reading is that the shape of the network and the choice of messenger have to be considered together.</p>
+  <p>A sensitivity analysis with 50 Latin hypercube samples and four importance measures points the same way. How fast trust adjusts, how fast news fades and how fast people learn carry more than 60% of the total importance.</p>
+</section>
+
+<section class="limits" id="limits" data-toc="What to keep in mind">
+  <h2>What to keep in mind</h2>
+  <ul>
+    <li>Parameters are plausible values from theory. They were not estimated from residents, and the outcomes were not compared with real votes.</li>
+    <li>The four campaign results are single runs with one network seed.</li>
+    <li>"Leader" means well embedded in a cluster. People who bridge clusters were not tested as messengers.</li>
+    <li>The rule that ends a discussion after a collapse may overstate how quickly real neighbors walk away.</li>
+  </ul>
+</section>
+
+<section class="mine" id="mine" data-toc="My part">
+  <h2>My part</h2>
+  <div><h3>Contribution</h3><p>First author. I designed the opinion-intention-vote architecture, wrote the model code and ran the scenario, network and sensitivity experiments, with supervision from Dujuan Yang and Qi Han.</p></div>
+  <div><h3>Skills used</h3><p>Agent-based modeling in Python, opinion dynamics, network generation and community detection, bootstrap intervals, Latin hypercube sampling with random-forest importance.</p></div>
+  <div><h3>Where it is useful</h3><p>For municipalities and energy coaches planning a neighborhood approach, it suggests three things to test in practice: reaching several groups at once, choosing messengers who link them, and answering bad news early.</p></div>
+</section>

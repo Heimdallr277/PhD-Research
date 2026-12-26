@@ -1,0 +1,45 @@
+<header class="plain-head">
+  <h1>Papers, thesis and code</h1>
+  <p>The full record behind the <a href="index.html#studies">six studies</a>.</p>
+</header>
+
+<section aria-labelledby="papers">
+  <h2 id="papers">Journal articles</h2>
+  <ul class="refs">{{ published }}</ul>
+  {{ ongoing }}
+  <h3>Conference papers</h3>
+  <ul class="refs">{{ conference }}</ul>
+</section>
+
+<section class="thesis-block" aria-labelledby="thesis">
+  <img src="{{ thesis_cover }}" alt="Painted front cover of the thesis: a village, a river and a church under a swirling sky" width="480" height="692" loading="lazy">
+  <div>
+    <h2 id="thesis">Thesis</h2>
+    <p class="big"><a href="{{ thesis_url }}" rel="noopener">{{ thesis_title }}</a></p>
+    <p>{{ thesis_detail }}<br>{{ thesis_people }}.</p>
+    <p>Open access through the TU/e research portal. Studies 1 to 5 correspond to Chapters 2 to 6. Study 6 followed the thesis and is not part of it.</p>
+    <p class="small">Cover design: Xinyi Mu and OpenAI. The paintings on this website were made for it in the same spirit.</p>
+  </div>
+</section>
+
+<section aria-labelledby="code">
+  <h2 id="code">Model code</h2>
+  <p class="prose">These repositories are public in the ALIGN4energy group on the GitLab server of Eindhoven University of Technology. I wrote the code, and each repository names the colleagues who checked it. This website does not copy it.</p>
+  <ul class="refs" style="margin-top:1rem">{{ code }}</ul>
+</section>
+
+{{ films }}
+
+<section class="poster-block" aria-labelledby="poster">
+  <div>
+    <h2 id="poster">Poster</h2>
+    <p>{{ poster_detail }}</p>
+    <p><a class="btn" href="{{ poster_file }}">Open the poster (PDF)</a></p>
+  </div>
+  <a href="{{ poster_file }}"><img src="{{ poster_preview }}" alt="Preview of the A1 poster Collective Decision-Making in Energy Transitions" width="800" height="1131" loading="lazy"></a>
+</section>
+
+<section aria-labelledby="reuse">
+  <h2 id="reuse">Reuse and attribution</h2>
+  <p class="prose">The journal articles marked CC BY 4.0 may be reused with a citation. The thesis is copyright 2026 Xinyi Mu. Text, paintings and code of this website carry no separate reuse license; please ask first. Institutional code stays under the terms of its own repositories.</p>
+</section>
