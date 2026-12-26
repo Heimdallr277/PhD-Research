@@ -8,7 +8,7 @@
   "profiles": [
     {
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/xinyi-mu-357348254/",
+      "url": "https://www.linkedin.com/in/xinyi-m-357348254/",
       "note": "Send me a message"
     },
     {
@@ -66,5 +66,14 @@
       "doi": "10.35490/EC3.2024.226"
     }
   ],
-  "films": []
+  "films": [
+    {
+      "title": "More Than the Sum of Its Parts: Collective Decision-Making in the Heat Transition",
+      "url": "https://vimeo.com/1247678106/e51c22d3c0"
+    },
+    {
+      "title": "Four Virtual Laboratories: Modelling Collective Decisions in the Heat Transition",
+      "url": "https://vimeo.com/1247678107/edaa0ab65a"
+    }
+  ]
 }
