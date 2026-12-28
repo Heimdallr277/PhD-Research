@@ -33,8 +33,7 @@ Studies 1-5 form my doctoral thesis. Study 6 extends this work to program design
 
 I implemented the thesis models in **Python**. I used discrete choice models to represent preferences, Bayesian updating to track changing beliefs, and building simulation results to identify feasible heating options. I tested which assumptions mattered by varying parameters and removing model components.
 
-- **Research code on TU/e GitLab** · [Social networks and voting](https://gitlab.tue.nl/a4e/a4e-public/social_network_model_heat_pump_adoption) · [Household heating adoption](https://gitlab.tue.nl/a4e/a4e-public/household_heating_adoption)
-- **Website source in this repository** · [JavaScript demonstrations](assets/js/models.js) · [Research claims and sources](content/claims.json) · [Build script](build.py)
+**Research code on TU/e GitLab** · [Social networks and voting](https://gitlab.tue.nl/a4e/a4e-public/social_network_model_heat_pump_adoption) · [Household heating adoption](https://gitlab.tue.nl/a4e/a4e-public/household_heating_adoption)
 
 The [evidence guide](https://heimdallr277.github.io/PhD-Research/evidence.html) distinguishes published findings, thesis results, and manuscript results from simplified demonstrations. The models explore possible mechanisms under stated assumptions. They have not been validated against observed decisions.
 
