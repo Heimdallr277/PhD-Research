@@ -16,7 +16,7 @@ I build **agent-based models** to study how individual choices become collective
 
 ## Six studies along one river
 
-Studies 1–5 form my doctoral thesis. Study 6 extends this work to retrofit program design. Select a scene or study title to open its interactive demonstration.
+Studies 1-5 form my doctoral thesis. Study 6 extends this work to program design. Select a scene or study title to open its interactive demonstration.
 
 <p align="center"><a href="https://heimdallr277.github.io/PhD-Research/studies/review.html#explore"><img src="assets/img/place-1.webp" width="16%" alt="Study 1 — The field"></a><a href="https://heimdallr277.github.io/PhD-Research/studies/voting.html#explore"><img src="assets/img/place-2.webp" width="16%" alt="Study 2 — Forming support"></a><a href="https://heimdallr277.github.io/PhD-Research/studies/learning.html#explore"><img src="assets/img/place-3.webp" width="16%" alt="Study 3 — Keeping support"></a><a href="https://heimdallr277.github.io/PhD-Research/studies/delegation.html#explore"><img src="assets/img/place-4.webp" width="16%" alt="Study 4 — Representing owners"></a><a href="https://heimdallr277.github.io/PhD-Research/studies/neighborhood.html#explore"><img src="assets/img/place-5.webp" width="16%" alt="Study 5 — Meeting the system"></a><a href="https://heimdallr277.github.io/PhD-Research/studies/program-design.html#explore"><img src="assets/img/place-6.webp" width="16%" alt="Study 6 — Designing the offer"></a></p>
 
