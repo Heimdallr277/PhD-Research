@@ -39,7 +39,7 @@ The [evidence guide](https://heimdallr277.github.io/PhD-Research/evidence.html) 
 
 ## Run the website locally
 
-Run this command from the repository root with Python 3.13. The build uses only the standard library.
+Run this command from the repository root with Python 3.9 or later. The build uses only the standard library.
 
 ```sh
 python build.py --check --serve

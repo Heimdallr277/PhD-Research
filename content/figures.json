@@ -247,7 +247,7 @@
  "miced": {
   "study": "review",
   "type": "coverage",
-  "evidence": "published",
+  "evidence": "thesis",
   "title": "Where the thesis models sit in the MICED framework",
   "caption": "MICED (Multi-Scale Integrated Collective-Energy Decision) stacks five layers between single actors and the wider transition. Each later model fills in part of it.",
   "source": "Thesis Figure 2.4 and Section 7.2.5",

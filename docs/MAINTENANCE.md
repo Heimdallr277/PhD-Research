@@ -23,8 +23,8 @@ If the address changes, update `url` in `content/site.json` and the links in `RE
 |---|---|
 | Study 5 is accepted | In `content/studies.json`, set `status` to `accepted`, fill in `journal`, and remove `status_detail`. |
 | Study 5 is published | Set `status` to `published` and fill in `journal`, `volume`, `article`, `year`, `doi` and `license`. Compare every number with the article. Then change `evidence` from `thesis` to `published` for its entries in `figures.json` and `claims.json`. |
-| The author list of Study 6 is final | In `content/studies.json`, replace `Mu, X., and co-authors` in `authors` by the full list. |
-| Study 6 is not submitted after all | Change its `status` from `submitted` back to `complete`. That one word updates the home page, the study page, the reference list and the note. Change the row in `README.md` too. |
+| An author list | Edit `authors` in `content/studies.json`. |
+| The status of a manuscript | Edit `status` in `content/studies.json`. That one word updates the home page, the study page, the reference list and the note. Change the row in `README.md` too. |
 | Study 6 goes under review | Set `status` to `under-review`. The `manuscript` labels stay as they are. |
 | Study 6 is published | Do what is described for Study 5, and change `evidence` from `manuscript` to `published`. The build stops until this is done. |
 | A code repository goes public | In `content/site.json`, add it under `code` with a `title`, `url`, `study` and `detail`. List only repositories that open without signing in. |
@@ -59,7 +59,7 @@ The build stops when one of these is broken:
 - A study in preparation has no figures or claims yet.
 - Every figure and claim names its source.
 
-The results of Study 6 are public on this site before the article is. Check that the co-authors agree and that the journal allows it. To take them down for a while, set the status to `in-preparation`, remove the entries of `program-design` from `figures.json` and `claims.json`, and shorten `content/studies/program-design.html`.
+To take the results of an unpublished study offline, set its status to `in-preparation`, remove its entries from `figures.json` and `claims.json`, and shorten its page in `content/studies/`.
 
 ## Labels for evidence
 
